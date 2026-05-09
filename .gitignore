@@ -1,0 +1,30 @@
+# Python environments and caches
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.ipynb_checkpoints/
+
+# Large local artifacts
+artifacts/
+images/
+Association_for_Computational_Linguistics__ACL__conference__2_/
+run_*/best_adapter/
+run_*/candidate_*.pt
+run_*/candidate_manifest.json
+run_*/run_*_outputs/
+*.safetensors
+*.pt
+
+# Dataset files and local scratch outputs
+train.csv
+val.csv
+test.csv
+sample_submission.csv
+submission.csv
+pixels_to_predictions_smolvlm.ipynb
+
+# OS/editor noise
+.DS_Store
+Thumbs.db

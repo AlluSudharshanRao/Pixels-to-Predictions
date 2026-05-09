@@ -1,0 +1,7 @@
+{
+  "best_checkpoint_subset_score": 0.8818897637795275,
+  "best_full_validation_score": 0.8816793893129771,
+  "best_epoch": 3,
+  "num_processes": 2,
+  "pipeline": "binary_choice_scoring_yes_no"
+}
