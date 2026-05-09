@@ -43,8 +43,8 @@ This repository is intentionally curated for **code submission** rather than arc
 - lightweight metrics files (`metrics_*.json`) where available
 - competition submission files for completed runs
 - consolidated experiment ledger:
-  - [ablation_summary.csv](C:\Users\sudha\OneDrive\Documents\New project 3\ablation_summary.csv)
-  - [ablation_summary.md](C:\Users\sudha\OneDrive\Documents\New project 3\ablation_summary.md)
+  - [ablation_summary.csv](./ablation_summary.csv)
+  - [ablation_summary.md](./ablation_summary.md)
 
 ### Excluded
 
@@ -126,7 +126,7 @@ The weighted ensemble in **`run_22`** delivered the best overall score in the pr
 | `run_21` | Ensemble | Majority vote with validation tie-breaking | `0.90561` |
 | `run_22` | Ensemble | Validation-calibrated weighted vote | `0.93762` |
 
-The full run-by-run ledger is available in [ablation_summary.csv](C:\Users\sudha\OneDrive\Documents\New project 3\ablation_summary.csv).
+The full run-by-run ledger is available in [ablation_summary.csv](./ablation_summary.csv).
 
 ## Reproducibility Notes
 
@@ -158,16 +158,16 @@ Ensemble runs (`run_21`, `run_22`) are lightweight and do not retrain the model.
 
 For a reviewer who wants to inspect the strongest components first:
 
-1. [run_16](C:\Users\sudha\OneDrive\Documents\New project 3\run_16)  
+1. [run_16](./run_16)  
    Best single-model run. Recommended starting point for understanding the strongest standalone configuration.
 
-2. [run_12](C:\Users\sudha\OneDrive\Documents\New project 3\run_12)  
+2. [run_12](./run_12)  
    First run to exceed `0.90`; demonstrates the impact of class-balanced binary training.
 
-3. [run_22](C:\Users\sudha\OneDrive\Documents\New project 3\run_22)  
+3. [run_22](./run_22)  
    Final weighted ensemble and best overall result.
 
-4. [ablation_summary.csv](C:\Users\sudha\OneDrive\Documents\New project 3\ablation_summary.csv)  
+4. [ablation_summary.csv](./ablation_summary.csv)  
    Structured summary of the entire ablation trajectory.
 
 ## Run Families at a Glance
